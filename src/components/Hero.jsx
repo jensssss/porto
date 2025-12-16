@@ -137,12 +137,12 @@ const Hero = () => {
           .hero {
             padding-top: 100px; /* More space for fixed navbar */
             min-height: auto;
-            padding-bottom: 4rem;
+            padding-bottom: 2rem; /* Reduced padding bottom */
           }
 
           .hero-content {
             grid-template-columns: 1fr;
-            gap: 3rem;
+            gap: 1.5rem; /* Reduced gap from 3rem */
             text-align: center;
           }
           
@@ -160,8 +160,17 @@ const Hero = () => {
           }
 
           .hero-visual {
-            transform: scale(0.9);
-            margin-bottom: 1rem;
+            transform: scale(1);
+            margin-bottom: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+          }
+
+          .hero-image {
+            max-height: 80vh; /* Allow it to be very tall */
+            width: auto; /* Let width adjust to maintain aspect ratio */
+            max-width: 100%; /* But don't overflow width */
           }
         }
       `}</style>
