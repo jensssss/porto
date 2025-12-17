@@ -37,19 +37,19 @@ const Experience = () => {
 
               <ul className="job-description">
                 <li>
-                  Delivered <strong>end-to-end Vulnerability Assessment & Penetration Testing (VAPT)</strong> across 33 enterprise engagements in Banking, Fintech, Automotive, and Capital Markets.
-                </li>
-                <li>
                   Uncovered <strong>127 validated security findings</strong> (including 2 Critical & 7 High), identifying key vulnerabilities such as IDOR/BOLA, WAF bypass (SQLi), and JWT Misconfiguration.
                 </li>
                 <li>
                   Conducted advanced <strong>mobile application security testing</strong>, bypassing SSL Pinning and Root/Jailbreak Detection using Frida and Objection.
                 </li>
                 <li>
-                  Performed <strong>infrastructure vulnerability assessments</strong> on AWS EC2, identifying misconfigurations and insecure services.
+                  Performed <strong>infrastructure vulnerability assessments</strong> on AWS ECS, identifying misconfigurations and insecure services.
                 </li>
                 <li>
                   Led remediation verification for 181 findings, achieving a <strong>100% closure rate</strong> for Critical/High severity issues.
+                </li>
+                <li>
+                  Delivered <strong>end-to-end Vulnerability Assessment & Penetration Testing (VAPT)</strong> across 33 enterprise engagements in Banking, Fintech, Automotive, and Capital Markets.
                 </li>
                 <li>
                   Collaborated directly with client engineering teams to validate logic flaws and complex vulnerabilities, providing <strong>code-level remediation</strong>  guidance that accelerated the patch cycle for critical findings.

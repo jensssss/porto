@@ -25,11 +25,13 @@ const Hero = () => {
         </div>
 
         <div className="hero-visual">
-          <img
-            src="/jenson-sofa-cropped.png"
-            alt="Jenson Carlton Santoso"
-            className="hero-image"
-          />
+          <div className="hero-image-container">
+            <img
+              src="/jenson-sofa-cropped.png"
+              alt="Jenson Carlton Santoso"
+              className="hero-image"
+            />
+          </div>
         </div>
       </div>
 
@@ -102,50 +104,79 @@ const Hero = () => {
           gap: 1rem;
         }
 
+        .btn {
+          padding: 0.75rem 1.75rem;
+          border-radius: 8px;
+          font-weight: 600;
+          transition: all 0.3s ease;
+          text-decoration: none;
+          display: inline-flex;
+          align-items: center;
+          font-size: 1rem;
+          letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+          background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+          color: #ffffff;
+          box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4); /* Neon Glow */
+          border: none;
+        }
+
+        .btn-primary:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 6px 20px rgba(6, 182, 212, 0.6);
+        }
+
         .btn-secondary {
           background: transparent;
-          color: var(--text-primary);
-          border: 1px solid rgba(255, 255, 255, 0.2);
+          color: var(--accent-cyan);
+          border: 1px solid rgba(6, 182, 212, 0.5);
         }
 
         .btn-secondary:hover {
-          border-color: var(--text-primary);
+          background: rgba(6, 182, 212, 0.1);
+          border-color: var(--accent-cyan);
+          box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
+          color: #fff;
         }
 
-        /* Hero Image - Visual Visual */
+        /* Hero Image - Neon Gradient Ring */
+        .hero-image-container {
+          position: relative;
+          display: inline-block;
+          margin: 0 auto;
+          padding: 6px; /* Width of the gradient border */
+          border-radius: 50%; /* Circular */
+          background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+          box-shadow: 0 0 40px rgba(6, 182, 212, 0.3); /* Outer glow */
+          transform: translateX(30px); /* Nudge right */
+        }
+
         .hero-image {
           width: 100%;
-          max-width: 550px;
-          height: auto;
-          max-height: 450px;
-          object-fit: contain;
+          max-width: 380px; /* Slightly smaller to fit */
+          height: 380px;
           display: block;
-          filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.2));
-          
-          /* Fade all 4 edges: Top, Bottom, Left, Right */
-          -webkit-mask-image: 
-            linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%),
-            linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
-          -webkit-mask-composite: source-in;
-          mask-image: 
-            linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%),
-            linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
-          mask-composite: intersect;
+          border-radius: 50%;
+          object-fit: cover;
+          background: #0f172a; /* Match page bg or slight contrast behind image */
+          border: 4px solid #0f172a; /* Gap between image and gradient ring */
         }
 
         @media (max-width: 768px) {
           .hero {
-            padding-top: 100px; /* More space for fixed navbar */
-            min-height: auto;
-            padding-bottom: 2rem; /* Reduced padding bottom */
+             padding-top: 100px;
+             min-height: auto;
+             padding-bottom: 2rem;
           }
 
           .hero-content {
             grid-template-columns: 1fr;
-            gap: 1.5rem; /* Reduced gap from 3rem */
+            gap: 1.5rem;
             text-align: center;
           }
-          
+
           h1 {
             font-size: 2.5rem;
           }
